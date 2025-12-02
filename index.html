@@ -1,0 +1,171 @@
+<html>
+    <head> 
+        <title> Colour studio</title>
+        <link rel="stylesheet" href="style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/1.5.3/jspdf.debug.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    </head>
+<body>
+    <div id="main">
+       <center><h1 id="heading">Color Studio</h1></center> 
+        
+         <div id="container">
+            <div id="font-color">   
+                  
+            <h1>Font Colors</h1>
+          <br>
+            <div style="display:grid;grid-template-columns: 1fr 1fr 1fr 1fr 1fr;row-gap: 10px;column-gap: 10px;">
+            <button style="background-color:red;" onclick="changeFontColor('red');"> </button>
+              <button style="background-color: brown;" onclick="changeFontColor('brown');"> </button>
+                <button style="background-color: yellow ;"onclick="changeFontColor('yellow');"> </button>
+                  <button style="background-color: violet;" onclick="changeFontColor('violet');"> </button>
+                    <button style="background-color: green ;"onclick="changeFontColor('green');"> </button>
+                  
+                        <button style="background-color: orange;" onclick="changeFontColor('orange');"> </button>
+                          <button style="background-color: blue;" onclick="changeFontColor('blue');"> </button>
+                            <button style="background-color: pink;" onclick="changeFontColor('pink');"> </button>
+                              <button style="background-color: grey ;"onclick="changeFontColor('grey');"> </button>
+                                <button style="background-color: black;" onclick="changeFontColor('black');"> </button>
+             <!-- <input type="color"onclick="changeFontColor(event.target.value);"> -->
+                 </div>
+         </div>
+          
+
+            <div id="background-color">
+              
+            <h1>background-Colors</h1>
+            <br>
+            <div style="display:grid;grid-template-columns: 1fr 1fr 1fr 1fr 1fr;row-gap: 10px;column-gap: 10px;">
+      
+              <button style="background-color: red;" onclick="changeBackgroundColor('red');"> </button>
+                <button style="background-color:brown;" onclick="changeBackgroundColor('brown');"> </button>
+                  <button style="background-color:yellow;" onclick="changeBackgroundColor('yellow');"> </button>
+                    <button style="background-color: violet;" onclick="changeBackgroundColor('violet');"> </button>
+                      <button style="background-color: green;" onclick="changeBackgroundColor('green');"> </button>
+                        <button style="background-color: black;" onclick="changeBackgroundColor('black');"> </button>
+                          <button style="background-color: orange;" onclick="changeBackgroundColor('orange');"> </button>
+                            <button style="background-color: blue;" onclick="changeBackgroundColor('blue');"> </button>
+                              <button style="background-color:pink;" onclick="changeBackgroundColor('pink');"> </button>
+                                  <button style="background-color:grey;" onclick="changeBackgroundColor('grey');"> </button>
+                            
+        
+         </div>
+    </div>
+
+    
+    <div id="background-image">
+              
+            <h1>background-image</h1>
+            <br>
+            <div style="display:grid;grid-template-columns: 1fr 1fr 1fr 1fr 1fr;row-gap: 10px;column-gap: 10px;">
+            <button style="background-image:url('bg1.jpg');" onclick="changebgImage('bg1.jpg');"> </button>
+              <button  style="background-image: url('bg4.jpg');" onclick="changebgImage('bg4.jpg');"></button>
+                <button style="background-image: url('bg5.jpg');" onclick="changebgImage('bg5.jpg');"> </button>
+                  <button style="background-image: url('bg6.jpg');" onclick="changebgImage('bg6.jpg');"> </button>
+                    <button style="background-image: url('bg7.jpg');" onclick="changebgImage('bg7.jpg');"> </button>
+                      <button style="background-image: url('bg8.jpg');" onclick="changebgImage('bg8.jpg');"> </button>
+                        <button style="background-image: url('bg9.jpg');" onclick="changebgImage('bg9.jpg');"> </button>
+                          <button style="background-image: url('bg3.jpg');" onclick="changebgImage('bg3.jpg');"> </button>
+                            <button style="background-image: url('bg10.jpg');" onclick="changebgImage('bg10.jpg');"> </button>
+                              <button style="background-image: url('bg2.jpg');" onclick="changebgImage('bg2.jpg');"> </button>
+                            
+           
+         </div>
+         </div>
+
+         <div id="font-style" >
+          <center><h1>font-styles</h1></center>
+          <br>
+         <div style="display: grid;column-gap: 10px;grid-template-columns: 1fr 1fr 1fr; row-gap: 10px;column-gap: 10px;">
+         
+          <h1 style="font-family: cursive;" onclick="changefontfamily('cursive')"> hello</h1>
+<h1 style="font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;" onclick="changefontfamily('Gill Sans')"> hello</h1>
+<h1 style="font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;" onclick="changefontfamily('Lucida Sans')"> hello</h1>
+<h1 style="font-family: 'Times New Roman', Times, serif;" onclick="changefontfamily(' Times New Roman')"> hello</h1>
+<h1 style="font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;" onclick="changefontfamily('Cambria')"> hello</h1>
+<h1 style="font-family: Verdana, Geneva, Tahoma, sans-serif;" onclick="changefontfamily('Verdana')"> hello</h1>
+         </div>
+
+</div>
+    </div>
+    </div>
+    <br><br>
+    <div id="texteditor">
+    <center> <h1 name="" id="text" contenteditable="true">  
+      
+      type your text here...</h1></center>  
+    </div>
+    <br>
+   <center> <button   style="border: 2px solid black;font-family: 200px; border-radius: 7px; width:100px;background-color: rgb(207, 149, 73);"onclick="downloadText()">Download</button></center>
+   <!-- <div>
+      <center><a href="bg10.jpg" download>
+    <button>Download Resume</button>
+</a>
+</center>
+    </div> -->
+<!-- <script src="script.js"> </script> -->
+ <!-- <script src="https://cdn.jsdelivr.net/npm/jspdf"></script> -->
+ <script>
+  function changeFontColor(color)
+{
+document.getElementById('text').style.color=color;
+}
+function changefontfamily(names)
+{
+document.getElementById('text').style.fontFamily=names;
+}
+function changeBackgroundColor(color)
+{
+    document.getElementById('text').style.backgroundImage=null;
+document.getElementById('text').style.backgroundColor=color;
+}
+
+function changebgImage(link)
+{
+document.getElementById('text').style.backgroundImage=`url(${link})`;
+}
+
+// function downloadText() {
+//     let element = document.getElementById("text");
+
+//     html2canvas(element).then(canvas => {
+//         let a = document.createElement("a");
+//         a.download = "text.png";      // file name
+//         a.href = canvas.toDataURL(); // convert to PNG
+//         a.click();
+//     });
+// }
+
+// function downloadText() {
+//     let text = document.getElementById("text").innerText;
+
+//     let pdf = new jsPDF();
+//     pdf.text(text, 10, 10);   // Put text inside PDF
+//     pdf.save("Mypage.pdf");     // Download PDF
+// }
+
+
+async function downloadText() {
+    const element = document.getElementById("text");
+
+    // Use html2canvas to capture the div as a canvas
+    const canvas = await html2canvas(element, {backgroundColor: null});
+    const imgData = canvas.toDataURL('image/png');
+
+    // Create a jsPDF instance
+    const { jsPDF } = window.jspdf;
+    const pdf = new jsPDF('p', 'pt', 'a4');
+
+    // Calculate width & height to fit A4 page
+    const pdfWidth = pdf.internal.pageSize.getWidth();
+    const pdfHeight = (canvas.height * pdfWidth) / canvas.width;
+
+    pdf.addImage(imgData, 'PNG', 0, 0, pdfWidth, pdfHeight);
+    pdf.save("Mypage.pdf");
+}
+
+
+ </script>
+</body>
+</html>
